@@ -50,6 +50,13 @@ export PS1="\[\033[01;32m\]\u@\h:\w\n\[\033[00m\]\$ "
 
 _Add usage instructions here once the project is set up._
 
+## Instalation
+###install required packages
+pip install -r requirements.txt
+
+### setup env files
+cp .env.example .env
+
 ## License
 
 _Add license information here if applicable._
