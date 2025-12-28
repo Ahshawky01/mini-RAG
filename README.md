@@ -57,6 +57,11 @@ pip install -r requirements.txt
 ### setup env files
 cp .env.example .env
 
+
+## Run the Fast API
+```bash
+$ uvicorn main:app --host 0.0.0.0 --port 5000
+
 ## License
 
 _Add license information here if applicable._
