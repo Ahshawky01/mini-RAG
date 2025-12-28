@@ -1,0 +1,12 @@
+from email import message
+from fastapi import FastAPI
+
+app = FastAPI()
+
+@app.get("/welcome")
+def welcome():
+    return {
+        "message" : "hello world!"
+    }
+
+
